@@ -1,5 +1,7 @@
 {
   "version": 2,
+  "buildCommand": "",
+  "installCommand": "",
   "outputDirectory": "public",
   "rewrites": [
     { "source": "/api/health",       "destination": "/api/health" },
