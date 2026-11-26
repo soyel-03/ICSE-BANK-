@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/api/health",       "destination": "/api/health" },
+    { "source": "/api/study-plan",   "destination": "/api/study-plan" },
+    { "source": "/api/sample-grade", "destination": "/api/sample-grade" },
+    { "source": "/(.*)",             "destination": "/index.html" }
+  ]
+}
